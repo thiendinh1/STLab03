@@ -17,7 +17,7 @@ EduParking quản lý bãi giữ xe trong bộ nhớ với 12 yêu cầu nghiệ
 Quy trình thực hiện tuân thủ 6 bước chuẩn:
 1. Phân tích 12 Requirement & xác định expected độc lập.
 2. Thiết kế bảng Test Data (Positive / Negative / Edge theo EP & BVA).
-3. Tự động hóa **69 unit test** bằng `pytest` (AAA, 4 loại assertion, `setup_method`/`teardown_method`, `@pytest.mark.parametrize`, không dùng `mock`/`fixture`).
+3. Tự động hóa **69 unit test** bằng `pytest` (AAA, 4 loại assertion, `setup_method`/`teardown_method`, **13 hàm `@pytest.mark.parametrize`** — 12 hàm ở `test_functions.py` và 1 hàm ở `test_parking_lot.py`, không dùng `mock`/`fixture`).
 4. Xuất **Test Report v1** (`reports/v1`) trên `parking_app.py` nguyên bản — phát hiện **6 FAIL** tương ứng **4 defect thực tế**.
 5. Viết **4 Defect Reports** (`DEF-01` → `DEF-04`) và sửa thành `parking_app.py` v2 (lưu bản gốc `parking_app_v1.py`).
 6. Chạy **Regression** toàn bộ bộ test → xuất **Test Report v2** (`reports/v2`) đạt **69/69 PASS (100%)**, coverage **100% line / 100% branch**, và kiểm định chất lượng bằng **7 Mutant (7/7 killed)**.
@@ -45,13 +45,13 @@ Quy trình thực hiện tuân thủ 6 bước chuẩn:
 ## 3. Cấu trúc thư mục
 
 ```text
-STLab03_EduParking/
+STLab03_1/
 ├── README.md
 ├── requirements.txt
 ├── parking_app_v1.py                # Mã nguồn v1 nguyên bản (bằng chứng trước khi sửa)
 ├── parking_app.py                   # Mã nguồn v2 (đã khắc phục 4 defect)
-├── test_functions.py                # 47 unit test cho REQ-01 → REQ-05
-├── test_parking_lot.py              # 22 unit test cho REQ-06 → REQ-12 (kế thừa ParkingLotCase)
+├── test_functions.py                # 47 unit test cho REQ-01 → REQ-05 (12 hàm parametrize)
+├── test_parking_lot.py              # 22 unit test cho REQ-06 → REQ-12 (1 hàm parametrize, kế thừa ParkingLotCase)
 ├── test_report.py                   # Script tự động xuất báo cáo (XML, CSV, XLSX, HTML, PNG)
 ├── reports/
 │   ├── v1/                          # Báo cáo lần 1 (63 PASS / 6 FAIL)
