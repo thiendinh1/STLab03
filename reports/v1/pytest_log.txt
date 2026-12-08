@@ -1,0 +1,22 @@
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[31mF[0m[31m    [100%][0m
+=================================== FAILURES ===================================
+[1m[31m/Users/thiendinh/THIENDINH/Antigravity_projects/STLab03_EduParking/test_functions.py[0m:71: assert 2 == 1
+[1m[31m/Users/thiendinh/THIENDINH/Antigravity_projects/STLab03_EduParking/test_functions.py[0m:71: assert 3 == 2
+[1m[31m/Users/thiendinh/THIENDINH/Antigravity_projects/STLab03_EduParking/test_parking_lot.py[0m:50: AssertionError: assert True is False
+[1m[31m/Users/thiendinh/THIENDINH/Antigravity_projects/STLab03_EduParking/test_parking_lot.py[0m:120: assert 2 == 1
+[1m[31m/Users/thiendinh/THIENDINH/Antigravity_projects/STLab03_EduParking/test_parking_lot.py[0m:192: assert 5000 == 55000
+[1m[31m/Users/thiendinh/THIENDINH/Antigravity_projects/STLab03_EduParking/test_parking_lot.py[0m:201: assert 200000 == 250000
+- generated xml file: /Users/thiendinh/THIENDINH/Antigravity_projects/STLab03_EduParking/reports/v1/junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.9.6-final-0 ________________
+
+Coverage JSON written to file reports/v1/coverage.json
+- Generated html report: file:///Users/thiendinh/THIENDINH/Antigravity_projects/STLab03_EduParking/reports/v1/pytest_report.html -
+[36m[1m=========================== short test summary info ============================[0m
+[31mFAILED[0m test_functions.py::[1mTestReq02ParkedHours::test_edge_minute_boundaries[60-1][0m - assert 2 == 1
+[31mFAILED[0m test_functions.py::[1mTestReq02ParkedHours::test_edge_minute_boundaries[120-2][0m - assert 3 == 2
+[31mFAILED[0m test_parking_lot.py::[1mTestReq06CanEnter::test_edge_debt_around_100000[100000-False][0m - AssertionError: assert True is False
+[31mFAILED[0m test_parking_lot.py::[1mTestReq09AlreadyInside::test_negative_duplicate_check_in_keeps_occupied_unchanged[0m - assert 2 == 1
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_positive_lost_ticket_adds_50000_to_fee_and_revenue[0m - assert 5000 == 55000
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_edge_lost_ticket_still_adds_50000_on_top_of_capped_fee[0m - assert 200000 == 250000
+[31m[31m[1m6 failed[0m, [32m63 passed[0m[31m in 0.10s[0m[0m
