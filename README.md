@@ -4,7 +4,8 @@ Bài tập thực hành **STLab03 – Unit Testing & Assertions** môn **Softwar
 
 - **Sinh viên:** Lê Phan Thành Thiên Định
 - **MSSV:** 23110074
-- **GitHub Repository:** https://github.com/thiendinh1/STLab03_1
+- **Lớp:** 23TTH
+- **GitHub Repository:** https://github.com/thiendinh1/STLab03
 
 ---
 
@@ -45,7 +46,7 @@ Quy trình thực hiện tuân thủ 6 bước chuẩn:
 ## 3. Cấu trúc thư mục
 
 ```text
-STLab03_1/
+STLab03/
 ├── README.md
 ├── requirements.txt
 ├── parking_app_v1.py                # Mã nguồn v1 nguyên bản (bằng chứng trước khi sửa)
